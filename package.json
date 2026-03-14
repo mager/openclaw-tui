@@ -1,0 +1,22 @@
+{
+  "name": "openclaw-tui",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A fire multi-panel TUI for OpenClaw built with Ink",
+  "bin": {
+    "openclaw-tui": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.tsx",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "ink": "^5.0.1",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
